@@ -1,5 +1,5 @@
 {
   "redirects": [
-    { "source": "/(.*)", "destination": "https://drive.proton.me/urls/5AV8SY94NR#9zARroiX3zot/$1", "permanent": false }
+    { "source": "/(.*)", "destination": "https://drive.proton.me/urls/5AV8SY94NR#9zARroiX3zot", "permanent": false }
   ]
 }
